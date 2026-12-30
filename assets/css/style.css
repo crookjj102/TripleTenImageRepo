@@ -231,3 +231,29 @@ button:disabled {
   align-items: center;
   padding-top: 100px;
 }
+
+@media (max-width: 1440px) {
+  .gallery__image {
+    width: 325px;
+    height: 224px;
+  }
+
+  .gallery__new-image-btn {
+    width: 325px;
+    height: 224px;
+  }
+}
+
+@media (max-width: 393) {
+  .gallery__image {
+    width: calc(100%-40px);
+    /* height: 224px; */
+    aspect-ratio: 353 / 244;
+  }
+
+  .gallery__new-image-btn {
+    width: calc(100%-40px);
+    /* height: 224px; */
+    aspect-ratio: 353 / 244;
+  }
+}

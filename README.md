@@ -13,3 +13,6 @@ These tasks are spread out among several chapters.
 - Chapter 7 (Positioning) includes lessons 4 and 5
 
 The remaining two lessons are optional and are referred to in the optional confirmation modal task for Project 1 Part 5 at the end of Sprint 3.
+THE FIGMA:
+
+https://www.figma.com/design/qqZJtqHds1uQxRChnEQUwj/Image-Gallery-Responsive-Design-v1?node-id=1-22&t=yqQZRgcjOw9iD4FA-0 
